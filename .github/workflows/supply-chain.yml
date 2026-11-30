@@ -35,7 +35,7 @@ jobs:
 
       # cosign >= 2.6.0 is required: `attest-blob --statement <self-built in-toto Statement>`
       # (so the subject is exactly the firmware digest D) and `--new-bundle-format` both land in 2.6.
-      - uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
         with:
           cosign-release: v2.6.0
 
@@ -189,7 +189,7 @@ jobs:
 
       - name: CVE scan (grype via anchore/scan-action)   # F1 + idiomatic action
         id: scan
-        uses: anchore/scan-action@27805bf3b4e84b4a5c980df22ed233c00390a439 # v7.4.2
+        uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
         with:
           sbom: inputs/sbom.cdx.json
           output-format: json
